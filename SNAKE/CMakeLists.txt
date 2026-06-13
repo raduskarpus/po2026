@@ -1,0 +1,24 @@
+add_executable(SNAKE
+        SnakePlansza.h
+        SnakePlansza.cpp
+        main.cpp
+        wonsz.cpp
+        wonsz.h
+        wonszTextController.cpp
+        wonszTextController.h
+        wonszTextView.cpp
+        wonszTextView.h
+)
+add_executable(SNAKE-SFML
+        SnakePlansza.cpp
+        SnakePlansza.h
+        wonsz.cpp
+        wonsz.h
+        main-sfml.cpp
+        SNSFMLController.cpp
+        SNSFMLController.h
+        SNSFMLView.cpp
+        SNSFMLView.h
+)
+target_link_libraries(SNAKE-SFML
+        sfml-graphics)
